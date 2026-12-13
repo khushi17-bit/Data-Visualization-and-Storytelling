@@ -1,26 +1,26 @@
-# Data Visualization and Storytelling – Task 2
+# Blinkit Sales Analysis Dashboard
 
-## Project: Blinkit Sales Analysis Dashboard
+## Project Overview
+This project presents an interactive sales analysis dashboard for Blinkit, created using Microsoft Power BI.
 
-### Objective
-To analyze sales data and present meaningful business insights through interactive visualizations.
+## Objective
+To explore sales data and identify business insights through data visualization.
 
-### Tools Used
+## Tools Used
 - Microsoft Power BI
-- Data Analysis
 - Data Visualization
+- Data Analysis
 
-### Dashboard Features
-- Key Performance Indicators (KPIs)
-- Sales Analysis
-- Profit Analysis
-- Category-wise Performance
-- Regional Sales Analysis
+## Dashboard Features
+- Total Sales
+- Average Sales
+- Number of Items
+- Average Rating
+- Sales by Item Type
+- Outlet-wise Sales Analysis
+- Fat Content Analysis
+- Outlet Establishment Trends
 
-### Project Contribution
-This repository contains a Power BI project originally developed by my friend. I am sharing it as a reference submission with appropriate attribution.
-
-### Files Included
+## Files Included
 - Power BI Dashboard (.pbix)
-- Dataset (if permitted)
-- Dashboard Screenshots
+- Dashboard Screenshot (.jpg)
